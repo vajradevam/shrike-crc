@@ -1,0 +1,12 @@
+# io_map.pcf - crc32 on Shrike-Lite (SLG47910V). Mapping taken from the official
+# spi_loopback_led example (FPGA GPIO3/4/5/6 = SPI, GPIO18 = reset from RP2040 GP14).
+set_io clk          CLK         # external/internal clock
+set_io clk_en       OSC_EN      # oscillator enable
+set_io spi_sck      PIN_16_IN   # FPGA GPIO3  <- RP2040 GP2 (SCK)
+set_io spi_ss_n     PIN_17_IN   # FPGA GPIO4  <- RP2040 GP1 (CS)
+set_io spi_mosi     PIN_18_IN   # FPGA GPIO5  <- RP2040 GP3 (MOSI)
+set_io spi_miso     PIN_19      # FPGA GPIO6  -> RP2040 GP0 (MISO)
+set_io spi_miso_en  PIN_19_OE
+set_io spi_miso_in  PIN_19_IN   # same pad: d0 of the 4-bit bulk bus (MCU drives it)
+set_io bclk         PIN_9_IN    # FPGA GPIO18 <- RP2040 GP14: bulk nibble clock
+set_io rst_n        PIN_8_IN    # FPGA GPIO17 <- RP2040 GP15 (active low)

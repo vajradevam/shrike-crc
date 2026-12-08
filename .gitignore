@@ -1,0 +1,11 @@
+# toolchain output (regenerate with make)
+crc32/ffpga/build/
+# simulation output
+*.vvp
+*.vcd
+# Python
+__pycache__/
+*.pyc
+# editor / OS
+*.swp
+.DS_Store
