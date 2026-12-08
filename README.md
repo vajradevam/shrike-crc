@@ -65,3 +65,7 @@ mpremote run mcu/bench32b.py                       # benchmark (~1 h, mostly pur
 - Simulation: 52 tests, 0 errors at SCK rates 10-25 MHz (published check values plus random lengths).
 - Hardware: matches `binascii.crc32` on all vectors and on random buffers at 4.8-24 MHz write clocks; 2,000 bulk transfers with 0 errors.
 - Size: 351 of 1120 LUTs; runs at 50.31 MHz (placer reports 84.5 MHz achievable).
+
+## License
+
+GPL v2, see [LICENSE](LICENSE). The bundled [shrike-gen](https://github.com/trholding/shrike-gen) build files stay MIT, see [NOTICE](NOTICE).

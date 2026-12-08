@@ -1,0 +1,8 @@
+This repository is licensed under the GNU General Public License v2 (see LICENSE),
+except for the following third-party files, which keep their original MIT license:
+
+  crc32/shrike_gen/   shrike-gen, Copyright (c) 2026 Vulcan
+  crc32/Makefile      https://github.com/trholding/shrike-gen
+  crc32/shrike.mk
+
+The MIT license text is in crc32/shrike_gen/LICENSE.
